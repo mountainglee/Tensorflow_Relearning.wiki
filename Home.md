@@ -1,0 +1,1 @@
+Tensorflow 结构包括图和session。session里run，只计算和需要计算数相关的值。
